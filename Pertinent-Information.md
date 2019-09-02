@@ -111,6 +111,40 @@ https://m.youtube.com/watch?v=IAp7nZ7LhnQ
 https://www.instructables.com/id/Simple-Can-Crusher/
 
 
+ | Sl. No. | Components or Parts used | Mechanism/working Principle Identified | Links |
+ |-----|-----|-----|-----|
+ |       | Electronics / Mechanical |
+ | 1 | Arduino Uno | Arduino is an open source microcontroller which can be programmed | http://www.forum.arduino.cc/ |
+ | 2 | Frame | Provides support and connect other bodies for the purpose of transmitting force or motion |	https://www.cs.cmu.edu/~rapidproto/mechanisms/chpt3.html |
+ | 3 | Eccentric shaft | Eccentric shaft play an important role in ginning operation | 	https://www.researchgate.net/publication/259497394_A_Review_on_Design_and_Development_of_Eccentric_Shaft_for_Cotton_Ginning_Machine |
+ | 4 | Grooved wheel | It apply force over a longer distance and also the tension in the rope or cable to reduce the magnitude of the necessary force | https://www.thoughtco.com/six-kinds-of-simple-machines-2699235 |
+ | 5 | Fly wheel | Flywheel helps to efficiently store rotational energy | https://en.m.wikipedia.org/wiki/Flywheel |
+ | 6 |	Toggle plate | Toggle plate is a power transmission part of crusher used to support movable jaw plate and transmit crushing force to the back of body frame | https://www.grinderprocess.com/info/jaw-crusher-toggle-plate.html |
+ | 7 | Returning spring | A return spring is a responsible for contact mechanism |	https://deskthority.net/wiki/Return_spring |
+ | 8 | Jaw plate | The retrieving action of the jaw from its furthest end of travel is by springs for small crushers or by a pitman for large crushers | http://www.supermetalcompany.com/jaw-plates.html |
+
+## **References:**
+1.	http://www.google.ch/patents/us2493193 [1]
+2.	https://www.patents.google.com/patent/US2493193
+3.	http://www.ritchiewiki.com/wiki/index.php/Crusher#ixzz4KxwlFc3H
+4.	http://www.sanmechina.com/product-jaw.html [2]
+5.	International Journal of Mechanical and Industrial Technology ISSN 2348-7593 (Online) Vol. 2, Issue 2, pp: (155-159), Month: October 2014 - March 2015, Available at: www.researchpublish.com[2]
+6.	Mr. RamkrushnaS.More, Sunil J.Rajpal publishes a paper on “study of crusher”. International Journal Of Modern Engineering Research (IJMER), Vol 3, Issue.1, 2013 PP-518-522 ISSN: 2249-6645 [2]
+7.	Mr.Shahdab Hussain Mohammad present paper on “can crushing machine using pneumatics” IOSR Journal of Mechanical Engineering (IOSR – JMCE) e-ISSN: 2278-1684,P-ISSN: 2230-334X PP 60 – 63[2]
+8.	Mr.ShoichiKitani, Keicchiro Hayashi , Mitsiuro Yamashina and Keiko Takei present paper on “Automatic can crusher”.[2]
+9.	 Design Data Book for Machine Elements and Textbook of Machine Design by R.S.Khurmi and J.K.Gupta 14th edition S.Chnad Publication.[2]
+
+
+
+
+
+
+
+
+
+
+
+
 
 
  
