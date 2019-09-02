@@ -18,6 +18,8 @@ The crushing of rocks and aggregates has been a progressively demanding industry
 ## **Existing solutions**
 **1) Portable closed circuit crusher**
 
+![](https://cdn.forconstructionpros.com/files/base/acbm/fcp/image/2011/09/960w/eaglecrusher_ccportablecrushin_10360708.jpg)
+
 **Features of Portable Closed Circuit Crusher:**
 
 I. Two-deck retained inclined screen produces two cubical spec products
@@ -35,6 +37,8 @@ It is made up of frame, eccentric shaft,  grooved wheel,  fly wheel, moving jaw,
 The unique principles are the three-stage breaking action, the rotating screen effect, and the deep scroll tooth pattern. Initially, the material is gripped by the leading faces of opposed rotor teeth. Thus inducing force into material it exploits any natural weaknesses. Any lumps of material that still remain oversize, are broken as the rotors chop through the fixed teeth of the breaker bar, thereby achieving a three dimensional controlled product size.[3]
 
  **2) Cone Crusher**
+
+![](http://www.3benefitsof.com/wp-content/uploads/2014/06/3-Benefits-of-the-Cone-Crusher.jpg)
 
 **Features:**
 
@@ -57,6 +61,8 @@ Broken pieces of rocks fall down to the next position where it is broken again. 
 
 **3) Mobile Crusher**
  
+![](http://www.greatwallcrushers.com/uploads/allimg/151219/1-151219164955325.jpg)
+
 **Features:**
 
 Mobile crusher has the features of reasonable matching of all levels of crushing equipment; smooth discharging of the whole production line, reliable running condition, convenient operation and high efficiency and energy conservation. It has good mobility and can extend together with the raw materials site or construction site and has many types of combinations to satisfy the processing needs of different materials.
@@ -70,6 +76,8 @@ It is made up of frame, eccentric shaft, grooved wheel, fly wheel, moving jaw, s
 It breaks the rocks by squeezing it between the gyrating spindles. These spindles are fully covered with resistance mantle and a manganese bowl liner covers the hopper. Rocks get squeezed at the same moment when it enters in between the bowl liner and mantle. Only one time breaking is carryout of larger pieces of rocks from ore.[2]
 
 **4) Jaw Crushers**
+
+![](https://media.wirtgen-group.com/media/05_kleemann/images_content_3/technologies/brechtechnik/backenbrecher/Backenbrecher_190x200low_311x0.jpg)
 
 **Features:**
 
