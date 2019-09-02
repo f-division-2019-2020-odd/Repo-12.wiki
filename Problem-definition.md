@@ -14,4 +14,9 @@ A canteen is planning to send its used cup to a recycled plant. The cups need to
 3.	Clients: **Food Corporation**
 4.	Users: **canteen**
 
+  | Questions such as | This question helps the designer to |
+  |----|----|
+  | 1.	How will the crusher be used (Corporation / Industrial)? |  |
+  | 2.	How much can it cost? |--|
+
 
