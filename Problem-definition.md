@@ -19,14 +19,14 @@ A canteen is planning to send its used cup to a recycled plant. The cups need to
   |3.   Is it user friendly ?| Yes | * |
   |4.   what must be the size of the machine? | 70*30 cm |  |  | * |
   |5.	On what source do you need the machine to work on (Electricity/ Battery)?| Electricity | * |
-  |6.	How much cups does it crush at once ? | one cup at a time |   |   | * |
-  |7.	Which type of crusher do you need (Portable / Stationary)? | portable | * |
-  |8.	Time needed to a crush the cups? |  less than 15 sec |  |  | * |
-  |9.	Is it more or less power consuming ? | less power consuming | * |
+  |6.	How much cups does it crush at once ? | One cup at a time |   |   | * |
+  |7.	Which type of crusher do you need (Portable / Stationary)? | Portable | * |
+  |8.	Time needed to a crush the cups? |  Less than 15 sec |  |  | * |
+  |9.	Is it more or less power consuming ? | Less power consuming | * |
   |10.  Dispensing the cups? | yes |  | * |
-  |11.	Indication after crushing the cups ?| yes |  | * |
+  |11.	Indication after crushing the cups ?| Yes |  | * |
   |12.  intake of the cups? | yes |  | * |
-  |13.  Crushing and shredding the cups ? | yes |  | * |
+  |13.  Crushing and shredding the cups ? | Yes |  | * |
 
 
  **Following was the information obtained through basic research and customer interaction**
@@ -89,7 +89,7 @@ b.	Size of the cup crusher should be 70*32cm
 
 c.	One cup crushed at a time 
 
-d.      Less than 15 sec required to crush the cup
+d.      Time less than 15 sec required to crush the cup
 
 
 **Revised Problem definition:** “Design a cup crushing machine for canteen use which is safe to use, along with a low power consumption. It aims to be automatic, portable and should be easy to use. The machine should cost less than Rs. 4000/- and should be of the size 70*32cm. The machine should crush one cup at a time within 15 sec."
