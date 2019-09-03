@@ -5,30 +5,28 @@
 
 ## **Need Statement**
 
-A canteen is planning to send its used cup to a recycled plant. The cups need to be crushed as to decrease the volume occupied during transportation. Design a low cost solution for the same.
-
-### **Case Study**
+A canteen is planning to send its used cup to a recycled plant. The cups need to be crushed as to decrease the volume occupied during transportation. Design a low cost solution for the same
 
 1.	Need Statement: “Cup Crusher”
 2.	Designers: Gurulingaswamy Hiremath,  Mohammed Harmien Rafeeq,  Hanamappa Olekar,  Yallappa Avaradi 
 3.	Clients: **Food Corporation**
 4.	Users: **canteen**
 
-  | **Questions such as** | **This question helps the designer to** |
-  |----|----|
-  |1.	How will the crusher be used (Corporation / Industrial)? |  clients objrctive |
-  |2.	How much can it cost? | clients objrctive |
-  |3.	Which type of machine do you need (Manual / Automatic)?| clients objrctive |
-  |4.	Which type of crusher do you need?| clients objrctive |
-  |5.	On what source do you need the machine to work on (Electricity/ Battery)?| clients objrctive |
-  |6.	What other features is expected?| clients objrctive |
-  |7.	Which type of crusher do you need (Portable / Stationary)? | Constraints |
-  |8.	What shape and materials can the crusher be  made of? | Constraints |
-  |9.	What can be the size of  the crusher? | Constraints |
-  |10.	What’s the maximum weight that a crusher can be? |Constraints |
-  |11.	How should the machine interact with user? | Functions |
-  |12.	How is the working of machine  expected with user? | Functions |
-  |13.	Which type of safety is expected for user? | Functions |
+  | **Questions such as** | Answer | Objective | Function | constraint |
+  |----|----|-----|-----|-----|
+  |1.   Do you need automatic or manual machine  |  Automatic | * | 
+  |2.	How much can it cost? | Less than Rs. 4000 |    |    | * |
+  |3.   Is it user friendly ?| Yes | * |
+  |4.   what must be the size of the machine? | 70*30 cm |  |  | * |
+  |5.	On what source do you need the machine to work on (Electricity/ Battery)?| Electricity | * |
+  |6.	How much cups does it crush at once ? | one cup at a time |   |   | * |
+  |7.	Which type of crusher do you need (Portable / Stationary)? | portable | * |
+  |8.	Time needed to a crush the cups? |  less than 15 sec |  |  | * |
+  |9.	Is it more or less power consuming ? | less power consuming | * |
+  |10.  Dispensing the cups? | yes |  | * |
+  |11.	Indication after crushing the cups ?| yes |  | * |
+  |12.  intake of the cups? | yes |  | * |
+  |13.  Crushing and shredding the cups ? | yes |  | * |
 
 
  **Following was the information obtained through basic research and customer interaction**
@@ -44,51 +42,69 @@ A canteen is planning to send its used cup to a recycled plant. The cups need to
 
 ### **1.1	List of design objectives**
 
-a.	Crushing machine should be made safe (use of non toxic material, not have sharp edges)
+a.	Safety (use of non toxic material, not have sharp edges)
 
-b.	Crushing machine should be made tough enough (use of light weight tough material) 
+b.      Automatic
 
-c.	Crushing machine must be affordable (less initial cost, low maintenance)
+c.	Portable
 
-d.	Crushing machine should be user friendly (easy to operate, easy to carry) 
+d.	User friendly (easy to operate, easy to carry) 
 
-e.	Crushing machine must be eco friendly (low power consumption)
+e.	Low power consumption
 
 ### **1.2	Prioritizing the identified design objective**
 
 Priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC)
 
-  | Goals | Safety | Ease to use | Cost	| Low Power Consumption	| Score |
-  |-----|-----|-----|-----|-----|-----|
-  | Safety | *** | 1 | 1 | 0 | 2 |
-  | Ease to use | 0 | *** | 1 |	0 | 1 |
-  | Cost | 0 | 0 | *** | 0 | 0 |
-  |Low Power Consumption | 1 | 1 | 1 | *** | 3 |
+  | Goals | Safety | Ease to use | Portable | Automatic | Low Power Consumption	| Score |
+  |-----|-----|-----|-----|-----|-----|-----|
+  | Safety | *** | 1 | 1 | 1 | 1 | 4|
+  | Easy to use | 0 | *** | 0 |	0 | 1 | 1 |
+  | Portable | 0 | 1 | *** | 0 | 0 | 1 |
+  | Automatic | 0 | 1 | 1 | *** | 0 | 2 |  
+  |Low Power Consumption | 0 | 1 | 1 | 1 | *** | 3 |
+
+
+### **Rank the objectives in order of decreasing value of importance and the list is as follows**
+
+1. Safety
+
+2. Low power consumption
+
+3. Automatic
+
+4. Portable
+
+5. Easy to use
 
 Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem statement is formulated as follows 
 
-**“Design a cup crushing machine for the client which consumes low power, should be safe, must be easy to use and cost effective”**
+**“Design a cup crushing machine for canteen use which is safe to use, along with a low power consumption. It aims to be automatic, portable and should be easy to use”**
 
 **1.3	Identify constraints**
 
 a.	Cost of the cup crushing machine should not exceed Rs. 4000/-
 
-b.	Crushing machine should not weight more than 10 kg
+b.	Size of the cup crusher should be 70*32cm
 
-c.	It should be eco-friendly and reusable 
+c.	One cup crushed at a time 
 
-**Revised Problem definition:** “Design a cup crushing machine for the client which consumes low power, should be safe, must be easy to use and cost effective. Cost of the crushing machine should not exceed Rs. 4000/- and should not weight more than 10 kg, also should be eco-friendly and reusable”
+d.      Less than 15 sec required to crush the cup
 
+
+**Revised Problem definition:** “Design a cup crushing machine for canteen use which is safe to use, along with a low power consumption. It aims to be automatic, portable and should be easy to use. The machine should cost less than Rs. 4000/- and should be of the size 70*32cm. The machine should crush one cup at a time within 15 sec."
+ 
 **1.4    Establish functions**
 
-a.	Cup crushing machine must be taking the cups 
+a.	Intake of the cups
 
-b.	It should be crushing the cups
+b.	Crushing the cups
 
-c.	Pushing the crushed cups in a bin
+c.	Indicating after crushing (buzzer or alert message)
 
-**Revised Problem definition:** “Design an automated cup crusher which aims to have feature of low power consumption and low maintenance also should be taking the cups, crushing and pushing it into the bin for further process. It should be safe enough to operate and easy to use. Cost of the crushing machine should not exceed Rs. 4000/- and should not weight more than 10 kg, also it should be eco-friendly and reusable”
+d.      Dispensing the crushed cups in dispenser
 
+**Revised Problem definition:** “Design a cup crushing machine for the canteen use which should be safe and consumes low power. It must be operated automatically and should be portable. The size of the machine should be around 70*32cm. It must intake the cups, crushed one at a time within a span of 15 sec. After crushing it must indicate by means of a buzzer or alert message. Thereafter dispensing the crushed cups in a dispenser. Keeping in mind it must be easy to use."
 
  
 
