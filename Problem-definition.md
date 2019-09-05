@@ -13,7 +13,7 @@ A canteen is planning to send its used cup to a recycled plant. The cups need to
 4.	Users: **Canteen**
 
   | **Questions such as** | Answer | Objective | Function | Constrain |
-  |----|----|-----|-----|-----|
+  |----|-------|-----|-----|-----|
   |1.   Do you need automatic or manual machine  |  Automatic | * | 
   |2.	How much can it cost? | Less than Rs. 4000 |    |    | * |
   |3.   Is it user friendly ?| Yes | * |
