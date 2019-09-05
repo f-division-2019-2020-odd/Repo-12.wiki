@@ -17,7 +17,7 @@ A canteen is planning to send its used cup to a recycled plant. The cups need to
   |1.   Do you need automatic or manual machine  |  Automatic | * | 
   |2.	How much can it cost? | Less than Rs. 4000 |    |    | * |
   |3.   Is it user friendly ?| Yes | * |
-  |4.   What must be the size of the machine? | 32*32*70 cm |  |  | * |
+  |4.   What must be the size of the machine? | 32* 32* 70 cm |  |  | * |
   |5.	On what source do you need the machine to work on (Electricity/ Battery)?| Electricity | * |
   |6.	How much cups does it crush at once ? | One cup at a time |   |   | * |
   |7.	Which type of crusher do you need (Portable / Stationary)? | Portable | * |
@@ -57,7 +57,7 @@ d.	User friendly (easy to operate, easy to carry)
 Priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC)
 
   | Goals | Safety | Ease to use | Portable | Automatic | Score |
-  |-----|-----|-----|-----|-----|-----|-----|
+  |-----|-----|-----|-----|-----|-----|
   | Safety | *** | 1 | 1 | 1 | 3 |
   | Easy to use | 0 | *** | 0 |	0 | 1 |
   | Portable | 0 | 1 | *** | 0 | 1 |
