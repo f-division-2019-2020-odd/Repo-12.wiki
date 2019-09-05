@@ -17,7 +17,7 @@ A canteen is planning to send its used cup to a recycled plant. The cups need to
   |1.   Do you need automatic or manual machine  |  Automatic | * | 
   |2.	How much can it cost? | Less than Rs. 4000 |    |    | * |
   |3.   Is it user friendly ?| Yes | * |
-  |4.   What must be the size of the machine? | 32* 32* 70 cm |  |  | * |
+  |4.   What must be the size of the machine? | 32* 32* 70cm |  |  | * |
   |5.	On what source do you need the machine to work on (Electricity/ Battery)?| Electricity | * |
   |6.	How much cups does it crush at once ? | One cup at a time |   |   | * |
   |7.	Which type of crusher do you need (Portable / Stationary)? | Portable | * |
@@ -83,14 +83,14 @@ Based on the information gathered through interaction with client, initial surve
 
 a.	Cost of the cup crushing machine should not exceed Rs. 4000/-
 
-b.	Size of the cup crusher should be 32*32*70cm
+b.	Size of the cup crusher should be 32* 32* 70cm
 
 c.	One cup crushed at a time 
 
 d.      Time less than 15 sec required to crush the cup
 
 
-**Revised Problem definition: “Design a cup crushing machine for canteen use which is safe to use. It aims to be automatic, portable and should be easy to use. The machine should cost less than Rs. 4000/- and should be of the size 32*32*70cm. The machine should crush one cup at a time within 15 sec."**
+**Revised Problem definition: “Design a cup crushing machine for canteen use which is safe to use. It aims to be automatic, portable and should be easy to use. The machine should cost less than Rs. 4000/- and should be of the size 32* 32* 70cm. The machine should crush one cup at a time within 15 sec."**
  
 **1.4    Establish functions**
 
@@ -102,7 +102,7 @@ c.	Indicating after crushing (buzzer or alert message)
 
 d.      Dispensing the crushed cups in dispenser
 
-**Revised Problem definition: “Design a cup crushing machine for the canteen use which should be safe and user friendly. It must be operated automatically and should be portable. The size of the machine should be around 32*32*70cm. It must intake the cups, crushed one at a time within a span of 15 sec. After crushing it must indicate by means of a buzzer or alert message. Thereafter dispensing the crushed cups in a dispenser. It must be easy to use."**
+**Revised Problem definition: “Design a cup crushing machine for the canteen use which should be safe and user friendly. It must be operated automatically and should be portable. The size of the machine should be around 32* 32* 70cm. It must intake the cups, crushed one at a time within a span of 15 sec. After crushing it must indicate by means of a buzzer or alert message. Thereafter dispensing the crushed cups in a dispenser. It must be easy to use."**
 
  
 
