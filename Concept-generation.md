@@ -21,6 +21,19 @@ Revised Problem definition: “Design a cup crushing machine for the canteen use
 1. Indicating after crushing (buzzer or alert message)
 1. Dispensing the crushed cups in dispenser
 
+
+
+
+
+
+
+
+![Function Tree](https://github.com/f-division-2019-2020-odd/Repo-12/blob/master/Slide2.JPG?raw=true)
+
+
+
+
+
 **Morphological Chart** 
 
 | Function | Mean 1 | Mean 2 | Mean 3 | Mean 4 |
