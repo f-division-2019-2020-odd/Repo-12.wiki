@@ -6,9 +6,11 @@ Revised Problem definition: “Design a cup crushing machine for the canteen use
 |----|----|
 | Energy(Electrical) | Energy(Heat) |
 | Material(different size of cups) | Material(Crushed cups) |
-| Data(start button) | Data(alert message/Buzzer) 
+| Data(start button) | Data(alert message/Buzzer) 	
 
 
+
+														
 ### functions of cup crushing system
 
 1. intake of the cups
