@@ -8,7 +8,6 @@ Revised Problem definition: “Design a cup crushing machine for the canteen use
 | Material(different size of cups) | Material(Crushed cups) |
 | Data(start button) | Data(alert message/Buzzer) |
 
-	
 
 
 ### functions of cup crushing system
