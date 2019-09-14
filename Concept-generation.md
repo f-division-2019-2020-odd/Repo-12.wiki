@@ -24,7 +24,7 @@ Revised Problem definition: “Design a cup crushing machine for the canteen use
 
 
 
-
+![Function Tree](https://github.com/f-division-2019-2020-odd/Repo-12/blob/master/Slide1.JPG?raw=true)
 
 
 
