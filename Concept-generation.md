@@ -8,12 +8,10 @@ Revised Problem definition: “Design a cup crushing machine for the canteen use
 | Material(different size of cups) | Material(Crushed cups) |
 | Data(start button) | Data(alert message/Buzzer) |
 
+### functions of cup crushing system
 
-
-**Function of the cup crushing machine**
-
-1. Intake of the cups
-1. Crushing the cups
+1. intake of the cups
+1. crushing the cups
 1. Indicating after crushing (buzzer or alert message)
 1. Dispensing the crushed cups in dispenser
 
