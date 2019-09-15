@@ -8,19 +8,22 @@
 | Material(different size of cups) | Material(Crushed cups) |
 | Data(start button) | Data(alert message/Buzzer) 
 
+
+## Blackbox 
 	
 ![black box](https://github.com/f-division-2019-2020-odd/Repo-12/blob/master/Screenshot%20(2).png?raw=true)
 
 
 
 														
-### functions of cup crushing system
+### Functions of cup crushing system.
 
-1. intake of the cups
-1. crushing the cups
+1. Intake of the cups
+1. Crushing the cups
 1. Indicating after crushing (buzzer or alert message)
 1. Dispensing the crushed cups in dispenser
 
+## Functional tree
 
 
 
@@ -45,7 +48,7 @@
 |----|-----|----|----|----|
 | 1. Intake | Funnel | Chain belt | Manual |
 | 2. crushing | Hydraulic | Liver and pulley with chain | Shredding |   
-| 3. Alert user | M sf display | Buzzer | Light linking (LED) | 
+| 3. Alert user | Message display | Buzzer | Light linking (LED) | 
 | 4. Dispenser | Dustbin | Collecting box | 
 
 
