@@ -38,6 +38,7 @@
 
 ## **Glass Box representation**
 
+![](https://github.com/f-division-2019-2020-odd/Repo-12/blob/master/slide3.JPG?raw=true)
 
 
 ## **Morphological Chart** 
