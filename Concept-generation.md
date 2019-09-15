@@ -46,10 +46,10 @@
 
 | Function | Mean 1 | Mean 2 | Mean 3 | Mean 4 |
 |----|-----|----|----|----|
-| 1. Intake | Funnel | Chain belt | Manual |
-| 2. crushing | Hydraulic | Liver and pulley with chain | Shredding |   
-| 3. Alert user | Message display | Buzzer | Light linking (LED) | 
-| 4. Dispenser | Dustbin | Collecting box | 
+| 1. Intake | Funnel | Chain belt | Manual | Conveyor Belt |
+| 2. Crushing | Hydraulic | Liver and pulley with chain | Shredding |   
+| 3. Alert user | Message display | Buzzer | LED blinking | 
+| 4. Dispenser | Vacuum | Collecting box | 
 
 
 
