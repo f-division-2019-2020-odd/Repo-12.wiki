@@ -27,7 +27,6 @@
 
 
 
-![Function Tree](https://github.com/f-division-2019-2020-odd/Repo-12/blob/master/Slide1.JPG?raw=true)
 
 
 
@@ -39,7 +38,6 @@
 
 ## **Glass Box representation**
 
-![Glass Box](https://github.com/f-division-2019-2020-odd/Repo-12/blob/master/Slide3.JPG?raw=true)
 
 
 ## **Morphological Chart** 
