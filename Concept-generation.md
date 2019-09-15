@@ -1,6 +1,6 @@
-Revised Problem definition: “Design a cup crushing machine for the canteen use which should be safe and user friendly. It must be operated automatically and should be portable. The size of the machine should be around length=32cm, breadth=32cm, height=70cm. It must intake the cups, crushed one at a time within a span of 15 sec. After crushing it must indicate by means of a buzzer or alert message. Thereafter dispensing the crushed cups in a dispenser. It must be easy to use."
+**Revised Problem definition:** “Design a cup crushing machine for the canteen use which should be safe and user friendly. It must be operated automatically and should be portable. The size of the machine should be around length=32cm, breadth=32cm, height=70cm. It must intake the cups, crushed one at a time within a span of 15 sec. After crushing it must indicate by means of a buzzer or alert message. Thereafter dispensing the crushed cups in a dispenser. It must be easy to use."
 
-**List the inputs,outputs of the system and represent black box model**
+## **List the inputs,outputs of the system and represent black box model**
 
 |Input | Output
 |----|----|
@@ -34,12 +34,12 @@ Revised Problem definition: “Design a cup crushing machine for the canteen use
 
 
 
-Glass Box representation
+## **Glass Box representation**
 
 ![Glass Box](https://github.com/f-division-2019-2020-odd/Repo-12/blob/master/Slide3.JPG?raw=true)
 
 
-**Morphological Chart** 
+## **Morphological Chart** 
 
 | Function | Mean 1 | Mean 2 | Mean 3 | Mean 4 |
 |----|-----|----|----|----|
