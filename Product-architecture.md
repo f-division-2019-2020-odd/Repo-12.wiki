@@ -5,6 +5,7 @@
 1. Automatic
 
 
+
 Assign Weightage for stated Objectives
 
 | Objectives | Weightage |
@@ -15,7 +16,8 @@ Assign Weightage for stated Objectives
 | Portability | 5 |
 
 
-**## PUGH Chart**
+
+**PUGH Chart**
 
 | Objectives | Design Idea 1 | Design Idea 2 | Design Idea 3 | Design Idea 4 |
 |----|----|----|----|----|
@@ -28,7 +30,9 @@ Assign Weightage for stated Objectives
 | Total | +17 | -8 | 0 | 41 |
 
 
-**## The best concept selected is Design Idea 4**
+**The best concept selected is Design Idea 4**
+
+
 
 Justifications:
 
@@ -42,10 +46,10 @@ Justifications:
 | 2 | Automatic | 0 | It has same functions as the Datum in the context of automaticity. |
 | 2 | Ease of use | 06 | Cup is crushed and dispensed in the dispenser directly. Hence need no more tools to do that process. |
 | 2 | Portability | -5 | It has perfect transportable structure so it can be transported easily, than compared to the Datum which has to be installed permanently. |
-| 3 | Safety  | Used as Datum |
-| 3 | Automatic | Used as Datum | 
-| 3 | Ease of use | Used as Datum | 
-| 3 | Portability | Used as Datum |
+| 3 | Safety  | |  Used as Datum |
+| 3 | Automatic | | Used as Datum | 
+| 3 | Ease of use | | Used as Datum | 
+| 3 | Portability |  | Used as Datum |
 | 4 | Safety | 18 | As compared to the Datum it has well versed safety measures such as use of slanted container for the intake of cups to the crusher. |
 | 4 | Automatic | 07 | Automatic crushing of cups with the help of blades arranged in the machine and blowing of the crushed cups with the help of blower which automatically does the function of blowing of crushed into the dispenser. |
 | 4 | Ease of use | 06 | It has blower at the bottom for the collection of crushed cups into the dispenser. |
