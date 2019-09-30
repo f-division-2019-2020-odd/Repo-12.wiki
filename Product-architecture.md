@@ -6,6 +6,11 @@
 
 ### sketch 2
 
+![](https://github.com/f-division-2019-2020-odd/Repo-12/blob/master/95679e21-a672-464f-b759-bdab065c08c4.jpg?raw=true)
+
+### sketch 3
+
+
 
 
 
