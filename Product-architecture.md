@@ -4,6 +4,10 @@
 
 ![](https://github.com/f-division-2019-2020-odd/Repo-12/blob/master/6a10145e-6964-4360-885d-ca2451e5fb03.jpg?raw=true)
 
+### sketch 2
+
+
+
 
 **The identified and prioritized objectives are**
 1. Safety 
