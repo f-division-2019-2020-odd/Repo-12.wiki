@@ -31,6 +31,43 @@ Spatial interactions: Geometrical dimensions, degrees of freedom, tolerances and
 | Data |  |  | 
 | Spatial |  |     |
 
+# 2. CRUSHING UNIT 
+| ---- | Input unit | Notification | Dispencing unit |  
+|----|-----|----|----|
+| Energy |  | |  | 
+| Material | |  |   
+| Data |  |  | 
+| Spatial |  |     
+
+# 3. Notification:
+| ---- | Input unit| Crushing unit | Dispencing unit |  
+|----|-----|----|----|
+| Energy |  | |  | 
+| Material | |  |   
+| Data |  |  | 
+| Spatial |  |     |
+
+# 4. Dispencing unit:
+| ---- |Input unit | Crushing unit | Notification|  
+|----|-----|----|----|
+| Energy |  | |  | 
+| Material | |  |   
+| Data |  |  | 
+| Spatial |  |     |
+
+
+
+
+ 
+
+
+
+
+
+ 
+
+
+
 
 
 
