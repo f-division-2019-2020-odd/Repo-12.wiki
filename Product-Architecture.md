@@ -23,3 +23,6 @@ Data interactions: Signals (tactile, acoustic, electrical, visual, etc.) that mu
 
 Spatial interactions: Geometrical dimensions, degrees of freedom, tolerances and constraints that must be maintained between the subsystems.
 
+# 1. INPUT UNIT:
+|__||   |    |    |
+
