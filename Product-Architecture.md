@@ -24,5 +24,15 @@ Data interactions: Signals (tactile, acoustic, electrical, visual, etc.) that mu
 Spatial interactions: Geometrical dimensions, degrees of freedom, tolerances and constraints that must be maintained between the subsystems.
 
 # 1. INPUT UNIT:
-|----| Crushing unit  | Notification  | Dispencing unit   |    
+| ---- | Crushing unit | Notification | Dispencing unit |  
+|----|-----|----|----|
+| Energy |  | |  | 
+| Material | |  |   
+| Data |  |  | 
+| Spatial |  |     |
+
+
+
+
+ 
 
