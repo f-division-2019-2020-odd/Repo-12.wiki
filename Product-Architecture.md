@@ -26,34 +26,34 @@ Spatial interactions: Geometrical dimensions, degrees of freedom, tolerances and
 # 1. INPUT UNIT:
 | ---- | Crushing unit | Notification | Dispencing unit |  
 |----|-----|----|----|
-| Energy |  | |  | 
-| Material | |  |   
-| Data |  |  | 
-| Spatial |  |     |
+| Energy | Yes | Yes | No | 
+| Material | Yes | No | Yes | 
+| Data | No | Yes | NO |
+| Spatial | Yes | No| Yes |
 
 # 2. CRUSHING UNIT 
 | ---- | Input unit | Notification | Dispencing unit |  
 |----|-----|----|----|
-| Energy |  | |  | 
-| Material | |  |   
-| Data |  |  | 
-| Spatial |  |     
+| Energy | Yes | Yes | Yes | 
+| Material | Yes | No | Yes |  
+| Data | No | Yes | No | 
+| Spatial | Yes | No | Yes |    
 
 # 3. Notification:
 | ---- | Input unit| Crushing unit | Dispencing unit |  
 |----|-----|----|----|
-| Energy |  | |  | 
-| Material | |  |   
-| Data |  |  | 
-| Spatial |  |     |
+| Energy | Yes | Yes | Yes | 
+| Material | Yes | No | Yes |  
+| Data | No | No | Yes |
+| Spatial | Yes | No | Yes |
 
 # 4. Dispencing unit:
 | ---- |Input unit | Crushing unit | Notification|  
 |----|-----|----|----|
-| Energy |  | |  | 
-| Material | |  |   
-| Data |  |  | 
-| Spatial |  |     |
+| Energy | Yes | Yes | Yes | 
+| Material | Yes | Yes | No |   
+| Data | No | No | Yes |  
+| Spatial | Yes | Yes | No |
 
 
 
