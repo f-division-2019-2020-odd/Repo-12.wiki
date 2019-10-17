@@ -99,3 +99,5 @@
 ![](https://github.com/f-division-2019-2020-odd/Repo-12/blob/master/Flow%20chart.png?raw=true)
 
 ## **List of material**
+
+![](https://github.com/f-division-2019-2020-odd/Repo-12/blob/master/material%20list.png?raw=true)
