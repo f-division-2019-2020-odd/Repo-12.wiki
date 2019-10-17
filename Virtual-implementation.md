@@ -38,7 +38,7 @@
 ## **List of material**
 
 
-
+![](https://github.com/f-division-2019-2020-odd/Repo-12/blob/master/Crushing%20unit.png?raw=true)
 
 
 # **Subsystem 3**
