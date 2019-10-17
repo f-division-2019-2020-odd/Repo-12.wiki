@@ -61,10 +61,10 @@ Assign Weightage for stated Objectives
 
 | Design Idea No. | Objective | Score given | Justification |
 |----|----|----|----|
-|  1  | Safety | 09 | As the cup is induced in the machine with the help of conveyer belt it is more safe as compared to the Datum.|
+|  1  | Safety | 18 | As the cup is induced in the machine with the help of conveyer belt it is more safe as compared to the Datum.|
 |  1  | Automatic | 07 | It has a separate piston to push the crushed cup into the bin, while in the Datum the crushed cup has to be put manually into the bin.
 | 1   | Ease of use | 06 | Presence of Sensor in this design as compared to the Datum. |
-| 1   | Portability | -5 | It has perfect transportable structure so it can be transported easily, than compared to the Datum which has to be installed permanently. |
+| 1   | Portability | 10 | It has perfect transportable structure so it can be transported easily, than compared to the Datum which has to be installed permanently. |
 | 2 | Safety | -9 | Cup has to be inserted into the machine manually, which is to risky as it has hydraulic piston which is more powerful as it can cause injury to the operator while operating. |
 | 2 | Automatic | 0 | It has same functions as the Datum in the context of automaticity. |
 | 2 | Ease of use | 06 | Cup is crushed and dispensed in the dispenser directly. Hence need no more tools to do that process. |
@@ -74,8 +74,8 @@ Assign Weightage for stated Objectives
 | 3 | Ease of use | | Used as Datum | 
 | 3 | Portability |  | Used as Datum |
 | 4 | Safety | 18 | As compared to the Datum it has well versed safety measures such as use of slanted container for the intake of cups to the crusher. |
-| 4 | Automatic | 07 | Automatic crushing of cups with the help of blades arranged in the machine and blowing of the crushed cups with the help of blower which automatically does the function of blowing of crushed into the dispenser. |
+| 4 | Automatic | 09 | Automatic crushing of cups with the help of blades arranged in the machine and blowing of the crushed cups with the help of blower which automatically does the function of blowing of crushed into the dispenser. |
 | 4 | Ease of use | 06 | It has blower at the bottom for the collection of crushed cups into the dispenser. |
-| 4 | Portability | 10 | Presence of wheels at the bottom of the machine for the easy transportation of the machine from one place to another place. |
+| 4 | Portability | -5 | Presence of wheels at the bottom of the machine for the easy transportation of the machine from one place to another place. |
 
  
