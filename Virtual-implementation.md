@@ -50,7 +50,7 @@
 
 ## **Circuit diagram**
 
-
+![](blob:https://web.whatsapp.com/8af693f7-9b0a-4e16-b2f2-aa0f85816efc)
 
 
 ## **Flow chat** 
