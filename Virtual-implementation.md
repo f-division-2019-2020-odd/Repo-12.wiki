@@ -50,7 +50,7 @@
 
 ## **Circuit diagram**
 
-
+![](https://github.com/f-division-2019-2020-odd/Repo-12/blob/master/8af693f7-9b0a-4e16-b2f2-aa0f85816efc.jpg?raw=true)
 
 
 ## **Flow chat** 
