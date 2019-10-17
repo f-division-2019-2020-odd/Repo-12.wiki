@@ -8,7 +8,7 @@
 ## **Circuit diagram**
 
 
-
+![](https://github.com/f-division-2019-2020-odd/Repo-12/blob/master/circuit.png?raw=true)
 
 ## **Flow chat** 
 
@@ -29,7 +29,7 @@
 ## **Circuit diagram**
 
 
-
+![](https://github.com/f-division-2019-2020-odd/Repo-12/blob/master/circuit.png?raw=true)
 
 ## **Flow chat** 
 
@@ -72,7 +72,7 @@
 
 ## **Circuit diagram**
 
-
+![](https://github.com/f-division-2019-2020-odd/Repo-12/blob/master/circuit.png?raw=true)
 
 
 ## **Flow chat** 
