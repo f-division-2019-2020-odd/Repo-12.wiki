@@ -44,13 +44,13 @@ Assign Weightage for stated Objectives
 
 | Objectives | Design Idea 1 | Design Idea 2 | Design Idea 3 | Design Idea 4 |
 |----|----|----|----|----|
-| Safety | + | - | DATUM | ++ |
+| Safety | ++ | - | DATUM | + |
 | Automatic | + | 0 | DATUM | + |
-| Ease to use | + | + | DATUM | ++ |
-| Portability | - | - | DATUM | + | 
-| + Score | +22 | +6 | 0 | 41 |
-| - Score | -5 | -14 | 0 | 0 | 
-| Total | +17 | -8 | 0 | 41 |
+| Ease to use | ++ | + | DATUM | + |
+| Portability | + | - | DATUM | - | 
+| + Score | +41 | +6 | 0 | +22 |
+| - Score | 0 | -14 | 0 | -5 | 
+| Total | +41 | -8 | 0 | +17 |
 
 
 **The best concept selected is Design Idea 4**
