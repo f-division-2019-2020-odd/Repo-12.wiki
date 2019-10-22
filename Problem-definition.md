@@ -25,7 +25,7 @@ A canteen is planning to send its used cup to a recycled plant. The cups need to
   |9.	Is it more or less power consuming ? | Less power consuming | * |
   |10.  Dispensing the cups? | yes |  | * |
   |11.	Indication after crushing the cups ?| Yes |  | * |
-  |12.  intake of the cups? | yes |  | * |
+  |12.  intake of the cups? | Manual |  | * |
   |13.  Crushing and shredding the cups ? | Yes |  | * |
 
 
