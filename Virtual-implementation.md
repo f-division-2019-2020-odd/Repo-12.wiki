@@ -25,6 +25,7 @@
 
 ## **3D Model**
 
+
 ![](https://github.com/f-division-2019-2020-odd/Repo-12/blob/master/Screenshot%20(13).png?raw=true)
 
 
@@ -49,7 +50,6 @@
 
 ## **3D Model**
 
-![](https://github.com/f-division-2019-2020-odd/Repo-12/blob/master/Screenshot%20(14).png?raw=true)
 
 
 
@@ -74,7 +74,7 @@
 
 ## **3D Model**
 
-
+![](https://github.com/f-division-2019-2020-odd/Repo-12/blob/master/Screenshot%20(14).png?raw=true)
 
 
 ## **Circuit diagram**
