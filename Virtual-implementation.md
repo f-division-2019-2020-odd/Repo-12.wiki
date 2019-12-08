@@ -112,4 +112,7 @@
 
 ### **MOTOR SIZING**
 
+![](https://github.com/f-division-2019-2020-odd/Repo-12/blob/master/motor%20sizing%201.jpeg?raw=true)
+
+
 ![](https://github.com/f-division-2019-2020-odd/Repo-12/blob/master/motor%20sizing.jpeg?raw=true)
