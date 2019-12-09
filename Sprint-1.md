@@ -7,9 +7,9 @@ The fabrication of this subsystem involves the usage of IR sensor to sense the c
 
 
 ## **INTERACTION ASPECT DETAILS:**
-Data interaction: User given data is sent and received  Between IR sensor and microcontroller.	
+### **Data interaction:**    User given data is sent and received  Between IR sensor and microcontroller.	
  
-Energy interaction: Power is supplied to IR sensor through microcontroller and DC motor1 through 12v adapter.
+### **Energy interaction:**   Power is supplied to IR sensor through microcontroller and DC motor1 through 12v adapter.
 
 
 ## **PROGRAM:**
