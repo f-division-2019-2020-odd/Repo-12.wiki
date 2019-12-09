@@ -88,3 +88,5 @@ else if(IR_state==0)
 }
 
 ## **BUILT SUB SYSTEM IMAGE:**
+
+![](https://github.com/f-division-2019-2020-odd/Repo-12/blob/master/crushing%20image.jpg?raw=true)
